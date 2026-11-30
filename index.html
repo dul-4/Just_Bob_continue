@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Just Bob</title>
+        <meta name="description" content="just bob is a little buddy that lives exactly as long as your tab does. Feed him, entertain him, don't leave him alone.">
+        <meta property="og:title" content="just bob">
+        <meta property="og:description" content="a little buddy that lives exactly as long as your tab does.">
+        <link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg
+        xmlns='https://www.w3.org/2000/svg' viewBox='0 0 100'%3E%3Ctext y='.9em' font-size='90'%3E
+        🙂%3C/text%3E%3C/svg%3E">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?
+        family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap">
+        <link rel="stylesheet" href="styles.css">
+        <script src="main.js" defer></script>
+    </head>
+    <body>
+        <main>
+            <header>
+                <h1>just bob</h1>
+                <p>heyo! this is <strong>just bob</strong>, a little buddy who grows the longer you stay
+                in the tab. He gets hungry, he gets sad, he has feelings. Bob lives exactly as lon as your tab does.</p>
+            </header>
+
+            <section class="window" aria-label="Bob's tab">
+                <div class="titlebar">
+                    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="tab">bob.life</span>
+                </div>
+                <div class="screen">
+                    <p id="bobtalk" class="say" aria-live="polite">booting bob...</p>
+                    <div class="bobwrap">
+                        <img id="bobimg" alt="src/bob/5.png" alt="Bob">
+                        <div id="face" hidden aria-hidden="true">o_o</div>
+                    </div>
+                    <div id="prop" class="prop" hidden aria-hidden="true"></div>
+                </div>
+                    <div class="readout">
+                        <p id="bobis">bob is loading...</p>
+                        <p id="bobAge">open for 0s</p>
+                        <p id="bobstats">cookies eaten: 0 · balls thrown: 0</p>
+                    </div>
+            </section>
+        </main>
+    </body>
+</html>
